@@ -9,7 +9,7 @@ sidebar:
 ---
 
 <p align="center">
-  <img src="/assets/images/posts_img/about/gogh-tardis.jpg" alt="Gogh-style TARDIS"/>
+  <img src="/assets/images/about/gogh-tardis.jpg" alt="Gogh-style TARDIS"/>
   <figcaption align="center">옛날에 Neural style transfer 논문이 신기해 그려본(?) 이미지.</figcaption>
 </p>
 
