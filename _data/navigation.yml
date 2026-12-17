@@ -30,24 +30,22 @@ categories:
         url: /categories/sci-tech/data-analysis/
       - title: "Information Theory"
         url: /categories/sci-tech/information-theory/
-      - title: "AI"
-        url: /categories/sci-tech/ai/
+      - title: "Causal Inference"
+        url: /categories/sci-tech/causal-inference/
 
   - title: "관심사"
     children:
       - title: "Time"
         url: /categories/interests/time/
-      - title: "Philosophy"
-        url: /categories/interests/philosophy/
+      - title: "Vita Activa"
+        url: /categories/interests/vita-activa/
       - title: "Productivity"
         url: /categories/interests/productivity/
-      - title: "Other Interests"
-        url: /categories/interests/interests-etc/
 
   - title: "모임"
     children:
-  #     - title: "폴티"
-  #       url: /categories/polty/
+      - title: "폴티"
+        url: /categories/club/polty/
       - title: "PseudoLab"
         url: /categories/club/pseudolab/
       - title: "Book Club"
@@ -55,15 +53,17 @@ categories:
 
   - title: "취미"
     children:
-  #     - title: "Doctor Who"
-  #       url: /categories/doctor-who/
-  #     - title: "Sherlock Holmes"
-  #       url: /categories/sherlock-holmes/
-    - title: "J. R. R. Tolkien"
-      url: /categories/hobby/tolkien/
-  #     - title: "The Prisoner"
-  #       url: /categories/prisoner/
-    - title: "Reviews"
-      url: /categories/hobby/reviews/
-    - title: "Other Hobbies"
-      url: /categories/hobby/hobby-etc/
+      - title: "Doctor Who"
+        url: /categories/hobby/doctor-who/
+      - title: "Sherlock Holmes"
+        url: /categories/hobby/sherlock-holmes/
+      - title: "J. R. R. Tolkien"
+        url: /categories/hobby/tolkien/
+      - title: "The Prisoner"
+        url: /categories/hobby/prisoner/
+      - title: "Alcohol"
+        url: /categories/hobby/alcohol/
+      - title: "Violin"
+        url: /categories/hobby/violin/
+      - title: "Reviews"
+        url: /categories/hobby/reviews/

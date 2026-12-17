@@ -1,9 +1,9 @@
 ---
-title: "AI"
+title: "Alcohol"
 layout: category
-permalink: /categories/sci-tech/ai/
+permalink: /categories/hobby/alcohol/
 author_profile: true
-taxonomy: AI
+taxonomy: Alcohol
 sidebar:
   nav: "categories"
 ---
