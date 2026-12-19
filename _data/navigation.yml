@@ -36,10 +36,10 @@ categories:
   - title: "커리어"
     slug: career
     children:
-      - title: "Financial Engineering"
-        url: /categories/career/financial-engineering/
       - title: "Culture Technology"
         url: /categories/career/culture-technology/
+      - title: "Financial Engineering"
+        url: /categories/career/financial-engineering/
   - title: "관심사"
     children:
       - title: "Time"
