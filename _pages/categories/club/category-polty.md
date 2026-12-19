@@ -1,9 +1,9 @@
 ---
-title: "폴티"
+title: "Polty"
 layout: category
 permalink: /categories/club/polty/
 author_profile: true
-taxonomy: 폴티
+taxonomy: Polty
 sidebar:
   nav: "categories"
 ---
