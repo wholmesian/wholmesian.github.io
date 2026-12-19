@@ -51,6 +51,9 @@ categories:
       - title: "Book Club"
         url: /categories/club/bookclub/
 
+  - title: "커리어"
+    slug: career
+    children: []
   - title: "취미"
     children:
       - title: "Doctor Who"
@@ -67,6 +70,3 @@ categories:
         url: /categories/hobby/violin/
       - title: "Reviews"
         url: /categories/hobby/reviews/
-  - title: "커리어"
-    slug: career
-    children: []
