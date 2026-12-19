@@ -35,7 +35,9 @@ categories:
 
   - title: "커리어"
     slug: career
-    children: []
+    children:
+      - title: "Research"
+        url: /categories/career/research/
   - title: "관심사"
     children:
       - title: "Time"
