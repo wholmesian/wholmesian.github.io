@@ -42,6 +42,9 @@ categories:
       - title: "Productivity"
         url: /categories/interests/productivity/
 
+  - title: "커리어"
+    slug: career
+    children: []
   - title: "모임"
     children:
       - title: "Polty"
@@ -51,9 +54,6 @@ categories:
       - title: "Book Club"
         url: /categories/club/bookclub/
 
-  - title: "커리어"
-    slug: career
-    children: []
   - title: "취미"
     children:
       - title: "Doctor Who"
