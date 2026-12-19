@@ -67,3 +67,6 @@ categories:
         url: /categories/hobby/violin/
       - title: "Reviews"
         url: /categories/hobby/reviews/
+  - title: "커리어"
+    slug: career
+    children: []
