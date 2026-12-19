@@ -1,9 +1,9 @@
 ---
-title: "Research"
+title: "Culture Technology"
 layout: category
 permalink: /categories/career/research/
 author_profile: true
-taxonomy: Research
+taxonomy: Culture Technology
 sidebar:
   nav: "categories"
 ---
