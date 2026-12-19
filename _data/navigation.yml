@@ -38,6 +38,8 @@ categories:
     children:
       - title: "Research"
         url: /categories/career/research/
+      - title: "Financial Engineering"
+        url: /categories/career/financial-engineering/
   - title: "관심사"
     children:
       - title: "Time"
