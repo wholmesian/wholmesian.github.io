@@ -33,6 +33,9 @@ categories:
       - title: "Causal Inference"
         url: /categories/sci-tech/causal-inference/
 
+  - title: "커리어"
+    slug: career
+    children: []
   - title: "관심사"
     children:
       - title: "Time"
@@ -42,9 +45,6 @@ categories:
       - title: "Productivity"
         url: /categories/interests/productivity/
 
-  - title: "커리어"
-    slug: career
-    children: []
   - title: "모임"
     children:
       - title: "Polty"
