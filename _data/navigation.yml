@@ -42,6 +42,8 @@ categories:
       - title: "Productivity"
         url: /categories/interests/productivity/
 
+      - title: "Quant"
+        url: /categories/interests/quant/
   - title: "모임"
     children:
       - title: "Polty"
